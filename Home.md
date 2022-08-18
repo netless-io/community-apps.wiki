@@ -1,0 +1,1 @@
+欢迎来到[「声网 RTE 2022 Innovation Challenge 编程挑战赛」](https://www.agora.io/cn/rte-hackathon-2022)wiki!
